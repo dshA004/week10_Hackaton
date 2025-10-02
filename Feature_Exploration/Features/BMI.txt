@@ -1,0 +1,29 @@
+Feature Exploration:
+
+1/ Impact on Medical costs because of BMI 
+
+A LITTLE BIT OF LOGIC HERE: GIVING IT A TRY......
+Charge vs BMI: ----
+
+So, the greater the BMI of a person, the greater the Charge will be.
+Because greater BMI = OBESITY = Health problems = LOTS OF MONEY SPENT MEDICAL COST to make sure to get the best quality of medical care = obese (BMI ≥ 30)
+- Prompt to Heart disease, diabetes / Chronic conditions
+- Will use healthcare services more often (e.g doctors visits, medications)
+- Might be hopitalised for often and for a longer time 
+
+
+
+
+
+GUESSING OF USING Scatter Plot.
+REASON: - 2 numerical variables
+X-axis: BMI
+Y-axis: Charges
+
+note:
+As BMI increases, the charge should increase too.
+Should be a positive correlation. (fancy wordssss)
+Can detect outlier ==> someone with a high BMI but low charges (DamNnn!)
+
+
+

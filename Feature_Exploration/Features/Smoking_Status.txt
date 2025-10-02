@@ -1,0 +1,17 @@
+If the person is a smoker, there is a higher risk of health problems, which leads
+to higher charges as the person will get sick often and will take time to get better. 
+Health Problem = 
+- Heart disease,
+- higher risk of getting a Stroke, 
+- higher risk of getting Cancer, 
+- weak immune system  
+
+
+If a person used to smoke but not anymore, they may have a slighty higher medical
+cost then non-smoker due to previous/already done damage but the medical cost 
+should be a little lower than current smokers
+
+
+
+THINKING OF USING BOCPLOT:
+- typically have significantly higher charges/ medical costs

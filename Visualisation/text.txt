@@ -1,0 +1,32 @@
+OK, so, the goal is to put everything that I've gathered till now 
+onto diagrams/ plots / graphs WATATATATATAT! ---- ---- ----- -----
+and of course there are A LOT OF THINGS THAT ARE MISSING because of that slow brain of mine
+
+
+I want to show changes/ relationships 
+RECAP: 
+BMI,
+Smoking Status,
+Dependent(Children)
+
+1/ between BMI and Charges (there should be a dedicated code somewhere for that)
+Will use Scatter Plot — BMI vs Charges
+NOTES:----
+-- shows the relationship between two variables using dots
+-- used to see patterns, trends, or correlations between variables
+
+2/ Box Plot(whisker plot ===>high school thingy) — Charges by Smoking Status
+NOTES:--- (looks like boxes)
+-- shows percentiles thing
+Q1 (25th percentile) → where 25% of data falls below
+Median (Q2, 50th percentile) → the middle value
+Q3 (75th percentile) → where 75% of data falls below
+
+
+3/ Bar chart ===> 
+
+
+
+
+
+EXPLAIN THE GRAPHHHHs

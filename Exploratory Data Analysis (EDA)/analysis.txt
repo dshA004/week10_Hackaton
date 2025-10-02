@@ -1,0 +1,150 @@
+MADIGRAAAAAAAaaaaAAAaaaaa!!!! ----- 
+
+
+--- deducing how age, sex, BMI, smoking habits, region (place where the person lives) can affect insurance cost = charges 
+
+--- dependant variable = charge (comparing to)
+--- indepandant variable = age, sex, BMI, smoking habits, region (picking one and relating it to charge), children smoker(
+     a very young age/something like that?) -- very wrong, it means how many kids depends on the insured person....
+
+given: ['age', 
+'sex', 
+'bmi', 
+'children', 
+'smoker',
+ 'region', 
+ 'charges'
+ ]
+
+
+
+
+
+A BIT MORE SERIOUS NOW.....
+
+Small Case Scenario:- 
+
+As a data analyst working in the health insurance sector, the goal is to explore
+the “Medical Cost PERSONAL Datasets” to uncover patterns and insights that could 
+inform pricing strategies, risk assessment, and personalized health care planning.
+
+I'm analyzing medical insurance costs based on age, gender, BMI, number of dependents(number of kids depending on the person in question.),
+smoking habits, and residential region(where they live).
+
+
+
+Problem?? - not sure right NOW
+
+What do I do?
+Data Collection:--
+"""cause and effect"""
+GIVEN FEATURES:=
+1. age (indepandant)
+2. BMI (indepandant)
+3. smoking status (still smoking????) (indepandant)
+4. medical costs (charges) (insuranceeeeeee) (dependant) 
+5. sex: female / male 
+6. charges: persons' health insurance
+
+So, we can see that the charges is 'dependant' as it depends on the
+persons' age, BMI, smoking status.
+
+
+
+Data Analysis:-- 
+1. Organize our data (group data, categorisation, sorting, visualize) -- which one????
+   -- will use regression analysis because (from the question) we want to understand the relationship
+    between variable (mainly because there are more than 1 variable)
+    to be checked how they affect the depandant variable
+    in this case, the depandant variable is 'charges'.
+
+2. Will visualize trends and tendencies through graphs, charts and watata.
+3. We want to know how do the factors affect the insurance cost.
+
+
+
+-- We've got to know that the youngest smoker is 18 years and the oldest smoker is 64 years old. 
+-- The youngest person has 0 people depending on them and the oldest person has 5 people depending on them.
+
+"""Remember: A picture is worth a thousand words, hence visualization is of key importance to describing data."""
+
+JUST COPY PASTE FROM CLASS ---- ----- ----- ----- ----- ----- ------ 
+4 types of data analysis:
+1. Descriptive analysis ==> " What has happened?"
+2. Why has this happened? (Diagnostic analysis)
+3. What might happen? ==> Predictive analysis
+4. What should i do about it? ==> Prescriptive analysis
+
+
+
+Summarize: JUST COPY (-from class) & NOTES/MODIFIED - 
+
+Descriptive ==> Based on historical observations and data,
+                here is charges are fluctuating according to the indepandant variables
+
+Diagnostic ==> Here we say why the charges are more for some people and 
+               less for others
+
+Predictive ==> Here is what will likely happen 
+               in the future (forecast/predict/project)
+
+Prescriptive ==> Here is what we should do to get 
+                 the desired results.
+
+
+
+
+FROM QUESTION: 
+- Use descriptive statistics 
+(overview of its distribution, central tendency, and spread)
+1. .describe() = Descriptive Statistics
+
+
+
+USED CHAT GPT + developers.institute notes + videos FOR ANSWERS BELOW:-- (Graphical summaries)
+- and visualizations to summarize the data = (IMPORTANT) USE libraries, MATPLOTLIB/ SEABORN/ PANDAS
+1. Distributions: Plot histograms for age, bmi, charges.
+2. Boxplots / Violin plots: charges by smoker status, by region, by sex.
+3. Scatter plots: age vs charges, bmi vs charges.
+4. Correlation matrix: Among numeric features (age, bmi, children, charges)
+   ---- NEED HELP!
+
+- Highlight any interesting trends or outliers
+1. there is no missing value
+2. Smokers and Non-smokers
+      no         1064
+      yes        274
+3. region :      how many people come from there!
+
+    southeast    364
+    southwest    325
+    northwest    325
+    northeast    324
+
+4. ### FROM EXPLORATORY DATA Analysis folder ==> histogram.py:
+AGE:
+- people are aged between 18 and 64 
+-- X-axis → age values (18 to 64).
+-- Y-axis → number of people
+
+BMI:
+-- X-axis → BMI
+-- Y-axis → number of people
+between 25 to 35 ==> obesity higher 
+
+
+children(independent)
+-- X-axis → number of children
+-- Y-axis → number of people who have those number of children
+not a lot peple have children(most = 0), most have 1 and a few have 4,5 children
+
+
+CHARGES:
+-- X-axis → charges
+-- Y-axis → number of people
+
+
+smoker vs non-smoker in different given region:---
+-- X-axis → smoke, don't smoke, regions: southeast, southwest, northeast, northwest
+There are more smokers than non-smokers
+

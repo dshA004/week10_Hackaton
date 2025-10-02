@@ -1,0 +1,14 @@
+SOME NOTES, AS I'M LOST AGAIN:
+This is how to choose the best type of visualisation for the exercise.
+NOTES: done myself
+
+
+
+GOAL IS TO EXPLORE THE IMPACT OF DIFFERENT FEATURES ON MEDICAL COSTS: 
+===> notes from developers.intitute + videos + chatgptS
+
+1/ Numeric → Numeric relationships (e.g., BMI vs Charges) ==> scatterplot
+2/Categorical → Numeric relationships (e.g., Smoker vs Charges) ==> boxplot
+3/discrete numeric → Number of Children vs Charges  ==> barplot 
+
+

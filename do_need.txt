@@ -1,0 +1,82 @@
+First step : Data Collection 
+
+simple:-- 
+
+1/ to get info
+.info() 
+
+
+2/ to get a 'summuray'
+.describe() ===> .mean(), .median(), .std()
+
+3/ to know how many smokers vs non-smokers are there per region
+- use histogram
+
+----------------------------------------------------------------------------------------------
+
+DATA PREPROCESSING:
+1/ check for missing value/ data
+.isnul().sum() --- is used to detect missing (null/NaN) values in a DataFrame and 
+count how many there are in each column
+
+
+USE libraries
+- MATPLOTLIB/ SEABORN/ PANDAS
+
+Matplotlib – Low-level plotting library
+Seaborn – High-level, statistically-aware plots
+Pandas – Quick plotting from DataFrames
+
+
+
+2/ can check for duplicate
+-- df.duplicated().sum() --- print()
+Remove duplicates if there are:
+df.drop_duplicates()
+how to know which is duplicate?
+-- 
+
+3/ check if outliers are present -- got the code from chat gpt
+-- NOT SURE OF THAT ONE
+sns.boxplot(x=df['bmi'])
+plt.title("Boxplot of BMI")
+plt.show()
+
+
+-- obvious outlier: -- be careful
+df = df[df['bmi'] < 50]
+
+
+4/ if too confusing, can change children to 'dependents' ==> meaning they depend on the person
+df = df.rename(columns={'children': 'dependents'})
+
+
+
+NOT SURE:
+I think that Standardization should be used because: 
+--- we are working with Regression??? - NEED HELP
+
+
+SHORT NOTES: - chat gpt
+- Normalize / Standardize Numerical Features
+Normalization: scales values between 0 and 1 
+(useful for algorithms sensitive to scale like neural networks).
+
+Standardization: transforms values to have mean = 0 and std = 1 
+(useful for regression, SVM, etc.).
+
+
+SO, WHAT NEED TO BE DONE: --
+1/ check for duplicate date ===> done/easy
+2/ APPLY Normalization AND Standardization to numerical features like age, bmi 
+and charges to prepare them for analysis
+
+Standardization:---- 
+reasons:-- 
+--numbers are in very different ranges,
+-- so, we scale age,bmi, charges to make them easier to compare
+use: to install: pip install scikit-learn
+from sklearn.preprocessing import StandardScaler
+scaler = StandardScaler()
+====> normally, age, bmi, and charges will be rescaled so 
+they are on the same level
